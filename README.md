@@ -14,20 +14,20 @@ This agent triages customer support tickets for HackerRank, Claude, and Visa usi
 ```bash
    pip install -r requirements.txt
 
-
+```
 2. Create a .env file in the root directory (do not commit this file!) and add your API key:
 
 ```bash 
     OPENROUTER_API_KEY=your_openrouter_api_key_here
 
 (Note: The script will also fallback to checking GEMINI_API_KEY if OPENROUTER_API_KEY is not found).
-
+```
 
 3. How to Run
 
 ``` bash 
     python main.py
-
+```
 
 4. Expected Output
 
