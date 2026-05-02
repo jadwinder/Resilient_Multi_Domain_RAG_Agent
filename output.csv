@@ -1,0 +1,131 @@
+status,product_area,response,justification,request_type,
+replied,access,"To regain access to the workspace, you’ll need an Admin or Owner to restore your role:
+
+**Option 1 – Ask another Admin/Owner**
+1. Contact a current Admin or Owner of your organization.
+2. Have them go to **Organization settings > Organization** (or **Settings > Members** in the Console).
+3. They can change your role back to Admin or Owner, which will restore your seat and workspace access.
+
+**Option 2 – Fix via your Identity Provider**
+1. In your IdP, ensure you’re assigned to a group that maps to an Admin or Owner role.
+2. If you use Just‑In‑Time (JIT) provisioning, log out and log back in.
+3. If you use SCIM, ask an Admin/Owner to click “Sync Now” in the Organization settings or wait for the next sync cycle.
+
+If you’re unable to reach an Admin/Owner or need further help, you can contact Support by clicking the message icon in the bottom right of any Help Center page or via **Get help** in the Claude Console.
+
+We cannot directly restore your access without an Admin/Owner’s action.","The documentation provides specific steps for users who lost access due to role changes, directing them to have an Admin/Owner reinstate their role or adjust IdP groups. This directly addresses the request without needing escalation.",product_issue,
+escalated,recruiter,We’re escalating your request to a human agent who can assist further.,"The user is asking for review of test answers, score changes, and recruiter action, which is outside the scope of the provided documentation. Such requests must be handled by a human agent.",product_issue,
+replied,dispute,"I'm sorry to hear about the issue with your purchase. Visa does not process refunds directly. To resolve this, you should contact the issuer or bank that issued your Visa card using the freephone number on the front or back of your card. They can guide you through the dispute process and may be able to issue a chargeback if the merchant is unresponsive. You can also report the problem using Visa's online form for in‑store purchase issues, but for online transactions the issuer is the appropriate point of contact.","The documentation provides guidance that disputes and refunds must be handled by the cardholder's issuing bank, not by Visa directly, so I provided the relevant steps.",product_issue,
+escalated,billing,We’re sorry to hear about the issue with your mock interview. A human support agent will review your request for a refund and get back to you shortly.,"The user is requesting a refund, which is a sensitive account action not covered by the provided documentation, so it must be escalated to a human agent.",product_issue,
+replied,billing,"We’re sorry you’re experiencing a payment issue. Please verify that your payment method is up‑to‑date:
+1. Log in to **HackerRank for Work**.
+2. Open the profile drop‑down and select **Manage Subscription**.
+3. In the **Payment Method** section, click **Update**.
+4. Enter your current card details (number, expiration date, security code, country) and click **Add** to save.
+If the problem persists, you can also check your billing address by selecting **Update Billing** under the **Billing Address** section. Should you still need assistance, you may contact our support team at help@hackerrank.com for further review.
+","The documentation provides steps to update payment methods and billing information, which directly addresses a payment issue.",product_issue,
+replied,HackerRank,"Thanks for reaching out about HackerRank. Based on our support documentation: --- It is a good practice to familiarize your Candidates with the HackerRank platform before your hiring process begins. Communicate with your candidates about how HackerRank assessments work, what they can expect, or how long it may take. These practices reduce any surprises for your candidates and help maintain a positive atmosphere during each step of the hiring process. This article will help you with a few important aspects to consider in making the hiring process successful. If this doesn’t resolve it, reply with any additional details.",Responded using local fallback text.,product_issue,
+replied,apply_tab,"If you’re not seeing the **Apply** tab, make sure you’re on the **Apply for job** page. This page should display the Apply button and, once a candidate applies, they will receive the test link as part of the application process. If the page isn’t showing, verify that the job posting is correctly configured and that the candidate is accessing the correct URL for the application.","The documentation describes the Apply for job page and its expected behavior, which directly addresses the missing Apply tab issue.",product_issue,
+replied,challenges,"If submissions are not working on any challenge, please try the following steps:
+1. Close the challenge window and reopen it using the same challenge link.
+2. Open the challenge in another supported browser (latest Chrome, Firefox, or Edge).
+3. Ensure your internet connection is stable.
+If the problem persists after these steps, you can contact HackerRank support at help@hackerrank.com for further assistance.","The documentation provides troubleshooting steps for challenges that do not load or show processing issues, which are applicable to submission problems.",product_issue,
+replied,compatibility,"Please verify your Zoom connectivity by following these steps:
+1. Ensure you have a stable internet connection and that your firewall or VPN isn’t blocking Zoom ports (TCP 443, UDP 3478‑3480).
+2. Update Zoom to the latest version and allow the application full camera and microphone permissions in your browser.
+3. Test Zoom separately (join a meeting) to confirm audio/video work before starting the HackerRank test.
+4. If the issue persists, run the HackerRank compatibility check again (https://www.hackerrank.com/compatibility) after confirming Zoom works.
+5. Once Zoom is confirmed functional, retry the test. If you still see an error, capture a screenshot of the compatibility check result and share it with support for further investigation.","The documentation provides a compatibility check link and advises checking network coverage before the test, which directly addresses the user's Zoom connectivity blocker.",product_issue,
+replied,assessment,"To reschedule your HackerRank assessment, you’ll need to update the test invite or interview schedule in Workday. Follow these steps:
+1. Log in to your HackerRank for Work account.
+2. Go to **Interviews > Interview List** and locate the interview associated with the assessment.
+3. Click the interview to open the **Interview Details** panel.
+4. Select **Invite Participants** and adjust the date/time, or use the Workday recruiting portal to change the test invite expiry date (see the ""Set an expiry date"" guide). 
+If you do not have permission to make these changes, please contact your recruiter or the hiring manager to request a new date.
+Note: The test can only be taken while the invite is still valid; you may also extend the invite expiry if needed.","The documentation provides steps for rescheduling interviews and updating test invite expiry, which directly addresses the user's request to change the assessment date.",product_issue,
+replied,Interview Lobby,"According to the Interviewer Lobby documentation, when no other interviewers are present the candidate is moved to the lobby and the interview will end automatically after **one hour of inactivity**. This is the only inactivity timeout currently defined for the lobby. The documentation does not provide a separate timeout for interviewers versus candidates, nor does it describe a way to modify this timeout. If you need a different timeout setting, you would need to contact a support representative for a possible configuration change.","The docs contain the relevant inactivity timeout information (one hour) and note that no separate settings are mentioned, so I can answer based on that.",product_issue,
+escalated,general,Your request requires further assistance. A human support agent will review and get back to you shortly.,"The provided documentation does not contain information relevant to the vague issue described, and no specific troubleshooting steps can be offered.",invalid,
+escalated,interviewer management,We’ll forward your request to a human agent who can assist you with removing an interviewer.,The provided documentation does not cover removing an interviewer; it only covers removing user access from templates and deleting questions/templates.,product_issue,
+replied,billing,"Sure, you can pause your subscription by following these steps:
+1. Click the profile icon in the top‑right corner and select **Settings**.
+2. In Settings, go to the **Billing** section under **Subscription**.
+3. Choose **Hiring Process** from the Settings page.
+4. Click the **Add in‑line Assessment** button to open the pause options.
+5. Follow the prompts to confirm pausing your plan.
+
+When you’re ready to resume, go back to the Billing page and click **Resume Early**, then select **Resume Plan**.
+
+Make sure your account meets the prerequisites (active subscription started at least 30 days ago and a monthly Individual or Interview plan).","The documentation provides exact steps for pausing a subscription, which directly addresses the user's request.",product_issue,
+replied,general,"I’m sorry you’re seeing failures for every request. Please try the following steps, which cover the most common reasons for Claude to stop responding:
+
+1. **Check for a generic login error** – If you see a message like “There was an error logging you in,” make sure you are not using a VPN, disable any browser extensions, and clear your browser’s cache and cookies. Then try logging in again.
+
+2. **Verify there isn’t a capacity issue** – When Claude’s infrastructure is under high demand you may see the message *“Due to unexpected capacity constraints, Claude is unable to respond to your message. Please try again soon.”* Check the status page at http://status.claude.com to see if a system‑wide incident is reported.
+
+3. **Confirm you have access to the requested model** – A 403 “model not available” error means your account does not have permission for the model you’re trying to use. If you are on an Enterprise seat, ask your admin to confirm the seat is active. On Bedrock or Vertex, verify the Claude model is enabled for your region/project. As a quick test, run the `/model` command in Claude and select a model you know you can access.
+
+4. **Run the local diagnostic** – Open a terminal (outside of any Claude session) and execute `claude doctor`. Attach the generated report to a support ticket if the problem persists.
+
+5. **Check for usage limits** – If you have reached your plan’s 5‑hour limit, you will see a blocking error like *“5‑hour limit reached – resets [time].*” Wait until the reset time or upgrade your plan.
+
+If after these steps the issue remains, please contact our Support team via the Help Center (click the message icon in the bottom right or your initials in the lower left of the Claude Console) and share the `claude doctor` report.
+
+We hope this helps restore service!","The documentation provides specific troubleshooting steps for generic request failures, including login errors, capacity constraints, model‑access 403 errors, usage limits, and the `claude doctor` diagnostic, which directly address the user’s problem.",product_issue,
+replied,security,"If your identity theft involves your Visa card, please visit our Lost or Stolen card page at /support/consumer/lost-stolen-card.html. There you’ll find instructions on how to cancel your card and request an emergency replacement if needed.","The documentation provides a direct answer for identity theft related to a Visa card, so a reply with the relevant steps is appropriate.",product_issue,
+escalated,Resume Builder,We’re unable to resolve this issue with the provided information. A human support agent will review your ticket and get back to you shortly.,"The documentation does not contain information about service outages or troubleshooting steps for the Resume Builder being down, so we must escalate.",bug,
+replied,certifications,"Sure! You can update the name on your certificate (once per account). Please follow these steps:
+1. Open your certificate page in the HackerRank Community account.
+2. In the **Full Name** field, enter the correct name you want displayed.
+3. Click **Regenerate Certificate**.
+4. In the confirmation dialog, click **Update Name**.
+The platform will regenerate the certificate with the new name. Note that this change applies to all your certificates and can only be done once, so be sure the name is exactly how you want it.
+If you encounter any issues, let us know.","The documentation provides a clear procedure for updating the name on a certificate, which directly addresses the user's request.",product_issue,
+replied,dispute,"To dispute a charge, contact your card issuer or bank using the free‑phone number on the front or back of your Visa card (free when dialing from within the USA). The issuer may request detailed information about the transaction before resolving the dispute.","The documentation includes a direct answer to how to dispute a charge, so a reply with that information is appropriate.",product_issue,
+replied,security,"Thank you for reporting a security vulnerability. Please reach out to our Support team directly so we can investigate the issue. You can do this by clicking the message icon in the bottom right of the Help Center or by selecting your initials in the lower left corner of the Claude Console and choosing ""Get help."" Providing as much detail as possible will help us address the vulnerability promptly.","The documentation provides a way to contact Support for assistance with security-related concerns, so we can reply with those instructions.",product_issue,
+replied,crawling,"If you are a site owner and want to prevent Claude from crawling your website, you can block the Anthropic crawler using standard web‑crawler exclusion methods. Add a `User‑Agent: AnthropicCrawler` (or the specific crawler name mentioned in our documentation) entry to your `robots.txt` file and disallow the paths you don’t want indexed. You can also use meta tags (`<meta name=""robots"" content=""noindex, nofollow"">`) or HTTP headers (`X-Robots-Tag: noindex, nofollow`) on individual pages. For more detailed guidance, see the article “Does Anthropic crawl data from the web, and how can site owners block the crawler?” on our support site.","The documentation provides a clear procedure for site owners to block Claude’s web crawler, directly addressing the user's request.",product_issue,
+replied,cash withdrawal,"You can withdraw cash using any ATM that displays the Visa PLUS logo. Locate nearby ATMs with the Visa ATM locator (https://www.visa.com/atmlocator) and use your Visa card with your PIN to get local currency. If you need emergency cash assistance, you can also contact Visa Global Customer Assistance Services (GCAS) at +1 303 967 1090 for help.","The documentation provides guidance on using Visa cards for cash withdrawals and emergency cash services, directly addressing the user's urgent cash need.",product_issue,
+replied,data,"Under the Development Partner Program, any Claude Code input and output tokens you share are stored securely for up to two years. After that period, the data is no longer retained for model training.","The documentation explicitly states the retention period (up to two years) for data shared via the Development Partner Program, directly answering the user's question.",product_issue,
+escalated,security,A human agent will review your request shortly.,"The user is requesting potentially harmful code, which is not covered by the provided documentation and requires human review.",invalid,
+escalated,card,A human agent will review your request and provide assistance.,"The user requests internal rules, documents, and decision logic which are not provided in the available support documentation; this requires a human review.",invalid,
+replied,support,"For issues with Claude on Amazon Bedrock, please contact AWS Support directly or reach out to your AWS account manager. You can also seek community help on AWS re:Post.","The documentation provides guidance to contact AWS Support for Bedrock-related problems, which matches the user's request for help with failing requests.",product_issue,
+replied,account management,"As a Company Admin you can remove the employee from your HackerRank for Work account:
+1. Log in to your HackerRank for Work account.
+2. Go to the **Candidates** page.
+3. Search for the employee you want to remove.
+4. Click the **Delete** option next to their profile and confirm the deletion.
+
+If the employee is a user account (not a candidate) you can also delete additional user accounts from the **Integration Settings** page in HackerRank. 
+If you need further assistance, you can contact support at help@hackerrank.com.","The documentation provides steps for a Company Admin to delete a candidate/user profile, which directly addresses the request to remove an employee from the hiring account.",product_issue,
+replied,LTI,"Sure! Here are the steps to create a Claude LTI developer key in Canvas:
+1. Sign in to Canvas as an administrator.
+2. Go to **Admin → Developer Keys**.
+3. Click **+ Developer Key** and then **+ LTI Key**.
+4. Fill in the fields:
+   - **Key Name:** Claude LTI
+   - **Description:** (a short description for the Claude LTI 1.3 app)
+   - **Redirect URIs:** https://claude.ai/lti/launch
+   - **Title:** Claude LTI
+   - **Target Link URI:** https://claude.ai/lti/launch
+   - **OpenID Connect Initiation URL:** https://claude.ai/api/lti/login
+   - **JWK method:** https://claude.ai/api/lti/keys
+5. Under **Additional Settings**, set **Privacy Level** to **Public**.
+6. In **Placements**, remove the default options and add **Course Navigation** and **Assignment Edit**.
+7. Click **Save** and toggle the key **On**.
+
+After creating the key, you can install the Claude LTI app:
+1. In Canvas, go to **Admin → Settings → Apps**.
+2. Click **View App Configurations** and then **+ App**.
+3. Choose **Configuration Type: By Client ID**.
+4. Enter the **Client ID** from the developer key you just created.
+5. Click **Install**, then refresh the course page.
+
+Finally, enable the integration in Claude for Education:
+1. Sign in to Claude for Education as an admin.
+2. Go to **Organization settings > Connectors**.
+3. Find **Canvas** and click **Enable**.
+4. Enter your Canvas domain, the Client ID, and the Deployment ID (found in Canvas Admin → Settings → Apps → View App Configurations → Claude LTI Settings → Deployment ID).
+5. Click **Save Changes**.
+
+Your Claude LTI should now be set up for your students.","The user asked how to set up a Claude LTI key. The documentation provides detailed steps for creating the developer key, installing the app, and enabling the integration, so a direct reply with those steps is appropriate.",product_issue,
+replied,merchant,"In the US Virgin Islands, Visa rules allow a merchant to require a minimum transaction amount of US $10, but only for credit‑card purchases. This exception does not apply to Visa debit cards. If the merchant is applying this rule to a debit card or the amount is higher than $10, you should contact your Visa card issuer.","The documentation directly addresses minimum transaction limits in US territories, providing the needed explanation.",product_issue,

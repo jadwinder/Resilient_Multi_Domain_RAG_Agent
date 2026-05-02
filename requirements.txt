@@ -1,0 +1,11 @@
+# API & Environment
+requests
+python-dotenv
+
+# Vector Database & Retrieval
+chromadb
+langchain-chroma
+langchain-core
+
+# Embeddings (Triggered by the HF Hub weights in your terminal)
+sentence-transformers
